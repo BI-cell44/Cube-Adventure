@@ -14,7 +14,7 @@ Ouvre `index.html` dans un navigateur.
 
 ## Héros
 
-Steve, Chevalier, Ninja, Archère, Barbare, Voleuse, Robot et Mage, chacun avec ses statistiques et son bonus.
+Explorateur, Chevalier, Ninja, Archère, Barbare, Voleuse, Robot et Mage, chacun avec ses statistiques et son bonus.
 
 ## Aventure
 
